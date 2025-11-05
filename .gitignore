@@ -23,3 +23,28 @@ dist-ssr
 *.sln
 *.sw?
 .env
+
+# Additional environment variables and secrets
+.env.local
+.env.development
+.env.development.local
+.env.test
+.env.test.local
+.env.production
+.env.production.local
+
+# API keys and credentials
+*.pem
+*.key
+*.cert
+*.crt
+.secrets
+secrets.json
+credentials.json
+config/secrets.yml
+config/credentials.yml
+
+# Service account files
+*-service-account.json
+service-account-*.json
+*-firebase-adminsdk-*.json
